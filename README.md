@@ -2,12 +2,15 @@
 
 Official Windows release repository (**EXE binary only**).
 
+**FREE TOOL - NOT FOR SALE.**
+
 ## Latest Download (v1.6)
 - [Download RootKaro-Black-Screen-Tool.exe](https://github.com/ETHAN96308/ROOTKARO-BLACK-SCREEN-TOOL/releases/latest/download/RootKaro-Black-Screen-Tool.exe)
 
 ## v1.6.0.0 Verification
 - **File:** `RootKaro-Black-Screen-Tool.exe`
-- **SHA-256:** `a2631e8b2a5cbe9444fcdf8d60b52374588f69de2c251d2c3492c5c332930587`
+- **Size:** `21809152` bytes
+- **SHA-256:** `9c662c1021848190c4f51914322a8c97712d6f9eb815d1163ea527516a1709b1`
 - **Website:** https://rootkaro.com/remote/user/
 
 ## What's New in v1.6
