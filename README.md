@@ -11,8 +11,9 @@ Official Windows release repository.
 - https://rootkaro.com/remote/user/
 
 ## What's New in v1.6
-- Platform Tools and Screen Mirror now work smoothly together
+- Compact Quick Tools (1-4) with **MORE FEATURES** toggle to expand 5-10
+- Two-way theme and time sync between website and tool
+- Platform Tools and Screen Mirror now use dedicated folders for fewer errors and faster startup
 - Improved ADB stability and automatic connection recovery
-- Your selected Black Screen theme stays saved until you change it
 - Fixed session timer accuracy and general stability improvements
 - Faster downloads and performance improvements
