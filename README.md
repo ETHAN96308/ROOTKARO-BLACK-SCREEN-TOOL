@@ -24,4 +24,10 @@ The ZIP contains the same EXE as the standalone download.
 
 ## Website
 
-[RootKaro user panel](https://rootkaro.com/remote/user/)
+Visit [RootKaro.com](https://rootkaro.com/) for firmware listings, recovery and EDL references, flashing tools, drivers, guides, and Quick Share.
+
+[Open the RootKaro user panel](https://rootkaro.com/remote/user/)
+
+## About me
+
+RootKaro.com is an independent project managed by Siddhant Singh. Read the [About page](https://rootkaro.com/about) for more information.
