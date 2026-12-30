@@ -2,25 +2,25 @@
 
 Official Windows release of RootKaro-Black Screen Tool.
 
-**Latest version: v2.0.3.1**
+**Latest version: v2.1**
 
 FREE TOOL - NOT FOR SALE.
 
 ## Download
 
 - [Download the standalone EXE](https://github.com/ETHAN96308/ROOTKARO-BLACK-SCREEN-TOOL/releases/latest/download/RootKaro-Black-Screen-Tool.exe)
-- [Download the ZIP containing the EXE](https://github.com/ETHAN96308/ROOTKARO-BLACK-SCREEN-TOOL/releases/latest/download/RootKaro-2.0.3.1.zip)
+- [Download the ZIP containing the EXE](https://github.com/ETHAN96308/ROOTKARO-BLACK-SCREEN-TOOL/releases/latest/download/RootKaro-2.1.zip)
 
 The ZIP contains the same EXE as the standalone download.
 
-## What's new in v2.0.3.1
+## What's new in v2.1
 
-- The main window shows the username and current version on separate lines.
-- The current version appears in the login, theme picker, and Platform Tools windows.
-- The user panel displays the latest available version and download link.
-- The admin PC panel shows each PC's reported tool version and Windows build after sign-in.
+- The main window shows the username followed by Black Screen Tool, with the version beneath it.
+- The tool footer message can be changed in the admin panel and refreshes in an open tool and on the website user panel.
+- Starting and stopping Black Screen keeps the taskbar available.
+- The current version appears across the tool and user panel.
 - Built-in file downloads use larger buffers and longer timeouts for large files.
-- The application includes an automatic update flow.
+- The application includes automatic updates.
 
 ## Website
 
